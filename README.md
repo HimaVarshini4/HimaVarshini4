@@ -1,5 +1,8 @@
-# Hi, I'm Hima Varshini Kolli 👋
+# 👋 Hi, I'm Hima Varshini Kolli
 
+🎯 **AI/ML Engineer** | **Computer Vision** | **MLOps** | **Autonomous Systems** | **Deep Learning & Generative AI**  
+📍 Jersey City, NJ, USA | 📧 himavarshini.connect@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/himavarshini4/) | 💻 [GitHub](https://github.com/HimaVarshini4)
 ### AI/ML Engineer | Computer Vision | MLOps | Autonomous Systems | Deep Learning
 
 ## 🧠 About Me
@@ -50,8 +53,8 @@ Production-style ML pipeline with training, tracking, containerization, API depl
 
 ## 📫 Connect With Me
 
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/himavarshini4/)
-- GitHub: [GitHub Profile](https://github.com/HimaVarshini4)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/himavarshini4/)
+- GitHub: [GitHub](https://github.com/HimaVarshini4)
 - Email: [himavarshini.connect@gmail.com](mailto:himavarshini.connect@gmail.com)
 
 
